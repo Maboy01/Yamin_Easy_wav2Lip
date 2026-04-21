@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model weights (demasiado grandes para GitHub, descargar por separado)
+checkpoints/*.pth
+checkpoints/*.pk1
+checkpoints/*.pkl
+checkpoints/*.dat
+gfpgan/
+
+# Archivos de runtime / sesión
+installed.txt
+last_detected_face.pkl
+last_file.txt
+config.ini
+
+# Archivos temporales y resultados
+temp/
+*.mp4
+*.wav
+*.avi
+*.mkv
+
+# Patches con rutas hardcodeadas locales
+patch.py
+patch2.py
+patch3.py
+patch4.py
