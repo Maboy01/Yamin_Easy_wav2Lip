@@ -108,7 +108,14 @@ pip install basicsr==1.4.2 batch-face==1.4.0 facexlib==0.3.0 gdown==4.7.1 gfpgan
 
 ### Paso 7 — Aplicar parches de compatibilidad
 
-`basicsr 1.4.2` usa APIs antiguas de numpy y torchvision que fueron eliminadas en versiones modernas. Hay que parchear dos archivos manualmente.
+`basicsr 1.4.2` usa APIs antiguas de numpy y torchvision que fueron eliminadas en versiones modernas.
+
+**Opción A — Script automático (recomendado):**
+```bash
+python apply_patches.py
+```
+
+**Opción B — Manual:** editar los archivos a mano como se indica abajo.
 
 **Parche 1 — `basicsr/utils/diffjpeg.py`**
 
@@ -272,11 +279,3 @@ mouth_tracking = False  # actualizar posición de máscara por frame (más lento
 debug_mask = False      # fondo en gris para visualizar la máscara
 ```
 
----
-
-## Créditos
-
-- [Easy-Wav2Lip](https://github.com/anothermartz/Easy-Wav2Lip) por anothermartz
-- [Wav2Lip original](https://github.com/Rudrabha/Wav2Lip)
-- [cog-Wav2Lip](https://github.com/devxpy/cog-Wav2Lip) — mejoras de velocidad
-- [GFPGAN](https://github.com/TencentARC/GFPGAN) — mejora facial
